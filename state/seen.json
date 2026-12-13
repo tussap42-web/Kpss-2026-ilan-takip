@@ -2216,7 +2216,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/2026-kpss-on-lisans-basvurularin-alinmasi-20260728141324252": {
@@ -3997,7 +3997,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-basvurularinin-alinmasi": {
@@ -4357,7 +4357,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://www.osym.gov.tr/2026ekpsskura-ile-engelli-kamu-personeli-yerlestirme-bazi-kamu-kurum-ve-kuruluslarinin-kadrolarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -4515,7 +4515,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://www.osym.gov.tr/2026kpss-lisans-kilavuz-ve-basvuru-bilgileri": {
@@ -4556,7 +4556,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -7991,7 +7991,7 @@
       "title": "Rekabet Kurumu 55 uzman yardımcısı alacak: Başvuru 7 Aralık'ta Rekabet Kurumu 55 rekabet uzman yardımcısı alacak. Başvurular 7-21 Aralık 2026'da Kariyer Kapısı'ndan yapılacak, yazılı sınav 23 Ocak 2027'de Ankara'da.",
       "url": "https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta.html",
       "source": "Memurlar.net",
-      "document_key": "text:238986580575165d8bc00424d7ba654f694490a0aa3a66acb867e5e2f3349adb",
+      "document_key": "text:ee702b011205bc7963d40b2c0565482839d09f894321878cbc9885b1b8896012",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -7999,15 +7999,16 @@
           "KPSS taban puanı açık biçimde okunamadı",
           "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
           "Mezuniyet/bölüm uygunluğu doğrulanamadı",
-          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
         ],
-        "deadline": "2026-12-21",
+        "deadline": null,
         "minimum_score": null,
         "application_start": "2026-12-07",
         "application_start_ambiguous": false,
         "score_conditions": [],
         "score_types": [],
-        "score_ambiguous": false,
+        "score_ambiguous": true,
         "kpss_exempt": false,
         "education_levels": [
           "Lisans"
@@ -8020,9 +8021,10 @@
         "exam_year_conflict": false,
         "driver_license_b": false,
         "special_conditions_detected": true,
-        "positions": []
+        "positions": [],
+        "unverified_deadline": "2026-12-21"
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87086/turkiye-su-enstitusu-baskanligi-1-sozlesmeli-personel-alacak.html": {
@@ -9552,25 +9554,24 @@
       "title": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı 11 Alan Uzmanı Alacak",
       "url": "https://ilan.memurlar.net/ilan/87143/yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-alan-uzmani-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:57dd11703245f58af48c7a9d26adb7775c266508d9634253487504d6feb59f50",
+      "document_key": "text:eea958f820f4e2e7f38e3557b8b8a94a85bf2acec2ea0d98dded254ad3284374",
       "assessment": {
-        "status": "excluded",
-        "reasons": [
-          "Açık lisans mezuniyeti şartı var; aday ön lisans mezunu"
-        ],
+        "status": "review",
+        "reasons": [],
         "warnings": [
           "KPSS taban puanı açık biçimde okunamadı",
           "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
           "Mezuniyet/bölüm uygunluğu doğrulanamadı",
-          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
         ],
-        "deadline": "2026-12-25",
+        "deadline": null,
         "minimum_score": null,
         "application_start": null,
         "application_start_ambiguous": false,
         "score_conditions": [],
         "score_types": [],
-        "score_ambiguous": false,
+        "score_ambiguous": true,
         "kpss_exempt": false,
         "education_levels": [
           "Lisans"
@@ -9583,9 +9584,10 @@
         "exam_year_conflict": false,
         "driver_license_b": false,
         "special_conditions_detected": true,
-        "positions": []
+        "positions": [],
+        "unverified_deadline": "2026-12-25"
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87149/mucur-belediyesi-1-memur-alacak.html": {
@@ -9875,7 +9877,7 @@
       "title": "Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak. Son başvuru tarihi 14 Ocak 2027",
       "url": "https://ilan.memurlar.net/ilan/87159/kuzey-anadolu-kalkinma-ajansi-4-personel-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:bf054802cc3ef40e1f48303e485fbc7e2404edc94706cdcb739d90547b81619b",
+      "document_key": "text:77c866f2073db49331679672ac964e775257779874da93fc3fc3aecdf8e1f21e",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -9883,15 +9885,16 @@
           "KPSS taban puanı açık biçimde okunamadı",
           "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
           "Mezuniyet/bölüm uygunluğu doğrulanamadı",
-          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
         ],
-        "deadline": "2027-01-14",
+        "deadline": null,
         "minimum_score": null,
         "application_start": null,
         "application_start_ambiguous": false,
         "score_conditions": [],
         "score_types": [],
-        "score_ambiguous": false,
+        "score_ambiguous": true,
         "kpss_exempt": false,
         "education_levels": [
           "Lisans"
@@ -9904,9 +9907,10 @@
         "exam_year_conflict": false,
         "driver_license_b": false,
         "special_conditions_detected": true,
-        "positions": []
+        "positions": [],
+        "unverified_deadline": "2027-01-14"
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html": {
@@ -10174,7 +10178,7 @@
       "title": "Türkiye Bilimler Akademisi Başkanlığı 5 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87126/turkiye-bilimler-akademisi-baskanligi-5-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:28c70ad14f3dfdf2af2031a360a7c60898d74bc2f4c7af450d2404451a63fb1f",
+      "document_key": "text:012c37d7ad5f081d45d4810c2845e7dc3542d2e0563528b27ec90663c9152023",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -10205,7 +10209,7 @@
         "special_conditions_detected": true,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87174/istanbul-zeytinburnu-belediyesi-30-zabita-memuru-alacak.html": {
@@ -10462,7 +10466,7 @@
       "title": "Karayolları Genel Müdürlüğü 2 Müfettiş Yardımcısı Alacak",
       "url": "https://ilan.memurlar.net/ilan/87175/karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:9254c120c9e8011a2d75034376bd7e7a091dbfa2d5bc27961194c1c6b6ef722d",
+      "document_key": "text:241345d24b15022924461d4ea108c1ae3bd1388c8d94fa5bed7803bca0cb4b41",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -10470,15 +10474,16 @@
           "KPSS taban puanı açık biçimde okunamadı",
           "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
           "Mezuniyet/bölüm uygunluğu doğrulanamadı",
-          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
         ],
-        "deadline": "2026-12-18",
+        "deadline": null,
         "minimum_score": null,
         "application_start": null,
         "application_start_ambiguous": false,
         "score_conditions": [],
         "score_types": [],
-        "score_ambiguous": false,
+        "score_ambiguous": true,
         "kpss_exempt": false,
         "education_levels": [
           "Lisans"
@@ -10491,9 +10496,10 @@
         "exam_year_conflict": false,
         "driver_license_b": false,
         "special_conditions_detected": true,
-        "positions": []
+        "positions": [],
+        "unverified_deadline": "2026-12-18"
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87193/tcdd-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alacak.html": {
@@ -10587,7 +10593,7 @@
       "title": "Kayseri Kay-Tur 9 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87188/kayseri-kay-tur-9-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:b80fced3b1f07bcacf2d85a5d21a4c414c92ab4394e60262cbbf9ad80e04e41f",
+      "document_key": "text:0d25d152aafbe1b99e05c9514cbd8d5f8e128f495618314ccd99c041b0e8f050",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -10618,7 +10624,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87187/tekirdag-saraykent-turizm-1-isci-alacak.html": {
@@ -10664,7 +10670,7 @@
       "title": "Kırklareli Pınarhisar Belediyesi 1 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87186/kirklareli-pinarhisar-belediyesi-1-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:802b915b72ed4dbe9ad41eb83700a7ace1a10ae5567a0137c8d8af43635fa0df",
+      "document_key": "text:13d0ef39fbf156db5bbb8d397d00b5f81d4ede1bea76e6df310c8327a9aaed47",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -10695,7 +10701,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87185/istanbul-bilisim-akilli-kent-teknolojileri-5-isci-alacak.html": {
@@ -10740,7 +10746,7 @@
       "title": "Antalya Elmalı SYDV Geçici 4 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87184/antalya-elmali-sydv-gecici-4-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:eaccbea2ce162ca7cc335d0b4b4acf3de94eab1670e6034641fd0e014f6fab45",
+      "document_key": "text:604c3307747b63a69e14aed940d93d51ad23333e05c688b39cb72314fe7c5dc4",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -10771,7 +10777,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87194/sivas-bilim-ve-teknoloji-universitesi-2-sozlesmeli-personel-alacak.html": {
@@ -10903,7 +10909,7 @@
       "title": "01:15 Piri Reis Üniversitesi Öğretim Üyesi ve Elemanı alacak",
       "url": "https://ilan.memurlar.net/ilan/87195/piri-reis-universitesi-ogretim-uyesi-ve-elemani-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:f4155b35ddd6d973dcaa760e35b1ab6a1e8a277bf1bb7a953eea89d6bda4153f",
+      "document_key": "text:8f82dd47c9bacaee83b1272fa946574823e81051a9d9efebea7f9f74bc5a932c",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -10934,7 +10940,7 @@
         "special_conditions_detected": true,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87200/munzur-universitesi-10-sozlesmeli-personel-alacak.html": {
@@ -11251,10 +11257,10 @@
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87221/mugla-mentese-belediyesi-5-isci-alacak.html": {
-      "title": "00:52 Muğla Menteşe Belediyesi 5 İşçi Alacak",
+      "title": "Muğla Menteşe Belediyesi 5 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87221/mugla-mentese-belediyesi-5-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:9dd8ca5d20d83d9765b41576c48f309c7e31621137ed20c8824a8f1c829b376b",
+      "document_key": "text:423f93d6241bfd0c59b627b875ad315737ba8215aff7e4e0d83537f30b86e74f",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -11285,14 +11291,14 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87220/kdz-eregli-belediyesi-1-isci-alacak.html": {
-      "title": "00:49 KDZ Ereğli Belediyesi 1 İşçi Alacak",
+      "title": "KDZ Ereğli Belediyesi 1 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87220/kdz-eregli-belediyesi-1-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:4cbef5534cf3abb313663f96127d88799c47c9674cd305e59290abdaab327bec",
+      "document_key": "text:520c398eaf8b3dd1c3477ace65392457d09301e733119484b955fc31f771b13e",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -11323,14 +11329,14 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87219/istanbul-hamidiye-kaynak-sulari-1-isci-alacak.html": {
-      "title": "00:46 İstanbul Hamidiye Kaynak Suları 1 İşçi Alacak",
+      "title": "İstanbul Hamidiye Kaynak Suları 1 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87219/istanbul-hamidiye-kaynak-sulari-1-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:f2009dc3d2c7d007ada01e9cc26424f03a53640efdeddd7dff34196e79fb249f",
+      "document_key": "text:796e04fc7c4057ba601255bc6a426554a0d772ff2402baa4c9679e77411fda92",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -11361,14 +11367,14 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html": {
       "title": "Balıkesir Edremit Belediyesi 1 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:2a582161820f1f029a3786ed9d68e4678f32ec611a57a5d9d61f479fa64f8fc5",
+      "document_key": "text:2ecdeddc223a7e805a7f9fbf98e3c2168cd65974b2c9a19af16656be5a7b58c8",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -11399,14 +11405,14 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html": {
       "title": "Çanakkale Kentsel Hizmetler 4 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:01c24a3b7fdc0a04ca855ff79dc72052cee482120eb2a085f63cd51f9db75509",
+      "document_key": "text:c0bcc3f521a922e0e8a3b00b1eb1b395a2aae6dcf9e6cc7eb908dc82584f7ac1",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -11437,14 +11443,14 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87223/agri-sydv-gecici-1-isci-alacak.html": {
       "title": "00:59 Ağrı SYDV Geçici 1 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87223/agri-sydv-gecici-1-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:08a3eaf3e7c89fa77018d041cadf286e92854abbb43d3a25dbc0c76d64f39c41",
+      "document_key": "text:bcee0ceb23b44c0e59c55a65f62cd4b5cb7e70e785dcec2868c0e558d6881367",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -11475,14 +11481,14 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html": {
       "title": "00:55 Samsun CNK Kültür Geçici 5 İşçi Alacak",
       "url": "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:4212aa1b320f9da29a275cef986d97b6608e76db33cc38f13547bd2267fc7448",
+      "document_key": "text:bef6b43375612eae848ae81c482166bc35a30dba56d2fce94c52b9913ac164ef",
       "assessment": {
         "status": "review",
         "reasons": [],
@@ -11513,7 +11519,135 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html": {
+      "title": "00:34 TCDD 67 Engelli ve Eski Hükümlü İşçi Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html",
+      "source": "Memurlar.net",
+      "document_key": "text:bca0b186aa107dbff8a1a57686353b31a5e2b3e448cd94589a8ff30e61649a47",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": "2026-12-18",
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": true,
+        "positions": []
+      },
+      "checked_on": "2026-12-14",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87224/orman-genel-mudurlugu-76-sozlesmeli-guvenlik-gorevlisi-alacak.html": {
+      "title": "00:24 Orman Genel Müdürlüğü 76 Sözleşmeli Güvenlik Görevlisi Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87224/orman-genel-mudurlugu-76-sozlesmeli-guvenlik-gorevlisi-alacak.html",
+      "source": "Memurlar.net",
+      "ocr_review_text": "Kanban\nK Güvenlik Görevlisi\nTOPLAN\n",
+      "detail_warning": "İlanda görsel tablo var; OCR metni insan kontrolü gerektiriyor",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Lisans"
+        ],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": true,
+        "positions": [],
+        "unverified_deadline": "2026-12-28"
+      },
+      "checked_on": "2026-12-14",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87226/ataturk-universitesi-5-sozlesmeli-personel-alacak.html": {
+      "title": "00:41 Atatürk Üniversitesi 5 sözleşmeli personel alacak",
+      "url": "https://ilan.memurlar.net/ilan/87226/ataturk-universitesi-5-sozlesmeli-personel-alacak.html",
+      "source": "Memurlar.net",
+      "ocr_review_text": "İLAN EDİLEN POZİSYONLARA AİT BİLGİLER\nİLAN ÜNVAN ve > 2 KPSS KPSS PUAN ns\ne Fakültelerin Psikoloji Bölümü Lisans mezunu olmak.\n» Klinik Psikoloji Alanında Yüksek Lisans yapmış olmak.\nPSK 01 Psikolog Lisans 3 2026 P3 e 2026 yil1 Kamu Personeli Seçme Sınavından (P3) en az 60\n(Kadin/Erkek) puan almış olmak.\ne Üniversitemiz Sağlık Araştırma ve Uygulama Merkezi\nMüdürlüğü (Hastane) emrinde görevlendirilecektir.\ne Ortaöğretim kurumlarının Hasta ve Yaşlı Hizmetleri alanı ve\ndallarından mezun olmak.\ne 2026yılı KPSS sınavından (P94) en az 60 puan almış olmak.\nDestek Personeli we gs Perr\nDP 01 (Kadın/Erkek) Ortaöğretim 2 2026 P94 . Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.\ne İhtiyaç halinde vardiyalı çalışma düzenine uyum sağlamak.\ne Üniversitemiz Sağlık Araştırma ve Uygulama Merkezi\nMüdürlüğü (Hastane) emrinde görevlendirilecektir.\n",
+      "detail_warning": "İlanda görsel tablo var; OCR metni insan kontrolü gerektiriyor",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Lisans"
+        ],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": true,
+        "positions": [],
+        "unverified_deadline": "2026-12-28"
+      },
+      "checked_on": "2026-12-14",
       "policy": "12155a82c1208a04"
     }
   },
@@ -12282,7 +12416,24 @@
     "text:2a582161820f1f029a3786ed9d68e4678f32ec611a57a5d9d61f479fa64f8fc5": "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html",
     "text:01c24a3b7fdc0a04ca855ff79dc72052cee482120eb2a085f63cd51f9db75509": "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html",
     "text:08a3eaf3e7c89fa77018d041cadf286e92854abbb43d3a25dbc0c76d64f39c41": "https://ilan.memurlar.net/ilan/87223/agri-sydv-gecici-1-isci-alacak.html",
-    "text:4212aa1b320f9da29a275cef986d97b6608e76db33cc38f13547bd2267fc7448": "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html"
+    "text:4212aa1b320f9da29a275cef986d97b6608e76db33cc38f13547bd2267fc7448": "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html",
+    "text:ee702b011205bc7963d40b2c0565482839d09f894321878cbc9885b1b8896012": "https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta.html",
+    "text:eea958f820f4e2e7f38e3557b8b8a94a85bf2acec2ea0d98dded254ad3284374": "https://ilan.memurlar.net/ilan/87143/yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-alan-uzmani-alacak.html",
+    "text:77c866f2073db49331679672ac964e775257779874da93fc3fc3aecdf8e1f21e": "https://ilan.memurlar.net/ilan/87159/kuzey-anadolu-kalkinma-ajansi-4-personel-alacak.html",
+    "text:012c37d7ad5f081d45d4810c2845e7dc3542d2e0563528b27ec90663c9152023": "https://ilan.memurlar.net/ilan/87126/turkiye-bilimler-akademisi-baskanligi-5-isci-alacak.html",
+    "text:241345d24b15022924461d4ea108c1ae3bd1388c8d94fa5bed7803bca0cb4b41": "https://ilan.memurlar.net/ilan/87175/karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak.html",
+    "text:0d25d152aafbe1b99e05c9514cbd8d5f8e128f495618314ccd99c041b0e8f050": "https://ilan.memurlar.net/ilan/87188/kayseri-kay-tur-9-isci-alacak.html",
+    "text:13d0ef39fbf156db5bbb8d397d00b5f81d4ede1bea76e6df310c8327a9aaed47": "https://ilan.memurlar.net/ilan/87186/kirklareli-pinarhisar-belediyesi-1-isci-alacak.html",
+    "text:604c3307747b63a69e14aed940d93d51ad23333e05c688b39cb72314fe7c5dc4": "https://ilan.memurlar.net/ilan/87184/antalya-elmali-sydv-gecici-4-isci-alacak.html",
+    "text:8f82dd47c9bacaee83b1272fa946574823e81051a9d9efebea7f9f74bc5a932c": "https://ilan.memurlar.net/ilan/87195/piri-reis-universitesi-ogretim-uyesi-ve-elemani-alacak.html",
+    "text:423f93d6241bfd0c59b627b875ad315737ba8215aff7e4e0d83537f30b86e74f": "https://ilan.memurlar.net/ilan/87221/mugla-mentese-belediyesi-5-isci-alacak.html",
+    "text:520c398eaf8b3dd1c3477ace65392457d09301e733119484b955fc31f771b13e": "https://ilan.memurlar.net/ilan/87220/kdz-eregli-belediyesi-1-isci-alacak.html",
+    "text:796e04fc7c4057ba601255bc6a426554a0d772ff2402baa4c9679e77411fda92": "https://ilan.memurlar.net/ilan/87219/istanbul-hamidiye-kaynak-sulari-1-isci-alacak.html",
+    "text:2ecdeddc223a7e805a7f9fbf98e3c2168cd65974b2c9a19af16656be5a7b58c8": "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html",
+    "text:c0bcc3f521a922e0e8a3b00b1eb1b395a2aae6dcf9e6cc7eb908dc82584f7ac1": "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html",
+    "text:bcee0ceb23b44c0e59c55a65f62cd4b5cb7e70e785dcec2868c0e558d6881367": "https://ilan.memurlar.net/ilan/87223/agri-sydv-gecici-1-isci-alacak.html",
+    "text:bef6b43375612eae848ae81c482166bc35a30dba56d2fce94c52b9913ac164ef": "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html",
+    "text:bca0b186aa107dbff8a1a57686353b31a5e2b3e448cd94589a8ff30e61649a47": "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html"
   },
   "aliases": {
     "https://www.konya.bel.tr/haber/konya-buyuksehirde-zabita-memuru-alimi-icin-basvurular-devam-ediyor": "https://www.konya.bel.tr/haber/konya-buyuksehirde-zabita-memuru-alimi-icin-basvurular-devam-ediyor",
@@ -12484,18 +12635,19 @@
     "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html": "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html",
     "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html": "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html",
     "https://ilan.memurlar.net/ilan/87223/agri-sydv-gecici-1-isci-alacak.html": "https://ilan.memurlar.net/ilan/87223/agri-sydv-gecici-1-isci-alacak.html",
-    "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html": "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html"
+    "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html": "https://ilan.memurlar.net/ilan/87222/samsun-cnk-kultur-gecici-5-isci-alacak.html",
+    "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html": "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html"
   },
   "delivery_cursor": 1,
   "last_run": {
-    "at": "2026-12-13T01:18:58.942069+03:00",
+    "at": "2026-12-14T00:46:55.799888+03:00",
     "status": "partial_source_error",
     "messages_sent": 0,
     "delivery_deferred": true,
     "sources_ok": 11,
     "sources_total": 14,
-    "details_failed": 3,
+    "details_failed": 5,
     "pending_messages": 0,
-    "pending_details": 132
+    "pending_details": 133
   }
 }
