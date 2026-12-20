@@ -20763,6 +20763,1048 @@
       },
       "checked_on": "2026-12-20",
       "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20102-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
+      "title": "19 Ocak 2011 KPSS-2010/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "url": "https://osym.gov.tr/kpss20102-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source": "OSYM",
+      "document_key": "text:b0c8c9f85d8048fb8e83109be1afe26153a2051c38554fa852472e2693e6eea7",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20113-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
+      "title": "6 Ocak 2011 KPSS-2011/3: Sağlık Bakanlığı Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "url": "https://osym.gov.tr/kpss20113-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "source": "OSYM",
+      "document_key": "text:e22d2368c257231e083e5295a1597e7f79ee102694b3af25ebf7f94bddbcf00c",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvuru-sureleri": {
+      "title": "2 Temmuz 2010 2010-KPSS Ortaöğretim / Önlisans: Başvuru Süreleri",
+      "url": "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvuru-sureleri",
+      "source": "OSYM",
+      "document_key": "text:b767baa09a42f7437af7ac1d261a529ce29c70e138cf07e92229395bc0ef8da5",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20105-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme": {
+      "title": "16 Haziran 2010 KPSS-2010/5: Sağlık Bakanlığı Sözleşmeli Pozisyonlarına Yerleştirme",
+      "url": "https://osym.gov.tr/kpss20105-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+      "source": "OSYM",
+      "document_key": "text:204a79c9831cbead36a6c29cfbd575154fcb9eaf4ba74e82039960a1decfc24f",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20104-cevre-ve-orman-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme": {
+      "title": "11 Haziran 2010 KPSS-2010/4: Çevre ve Orman Bakanlığı Sözleşmeli Pozisyonlarına Yerleştirme",
+      "url": "https://osym.gov.tr/kpss20104-cevre-ve-orman-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+      "source": "OSYM",
+      "document_key": "text:5b86f15196d67a670a6e08b615ec95a2377b4b89d750bfb646eca2b1d16255e4",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvurular": {
+      "title": "26 Mayıs 2010 2010-KPSS Ortaöğretim / Önlisans: Başvurular",
+      "url": "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvurular",
+      "source": "OSYM",
+      "document_key": "text:95076c2110aed1d556b2e4407753807c57a49d7da231ecd12c1acdb74f20792d",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20101-tercihler": {
+      "title": "12 Mayıs 2010 KPSS-2010/1: Tercihler",
+      "url": "https://osym.gov.tr/kpss20101-tercihler",
+      "source": "OSYM",
+      "document_key": "text:8ee08754c6815fcad011734658939bce8e8689a7f1e100dd865df760bb3d2f44",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/2010kpss-lisans-basvurular": {
+      "title": "6 Mayıs 2010 2010-KPSS Lisans: Başvurular",
+      "url": "https://osym.gov.tr/2010kpss-lisans-basvurular",
+      "source": "OSYM",
+      "document_key": "text:b4ab7b0dfb4400116c6c9d02488eb5835b507bebb10352f854e8757a2e5a42a6",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme": {
+      "title": "16 Mart 2010 KPSS-2010/3: Tarım ve Köyişleri Bakanlığı Sözleşmeli Pozisyonlarına Yerleştirme",
+      "url": "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+      "source": "OSYM",
+      "document_key": "text:f1cdea635af3f3deb6c442d24c309c2218d22688394700912c4163a9bee2e900",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-20260508151745467": {
+      "title": "4 Mart 2010 KPSS-2010/3: Tarım ve Köyişleri Bakanlığı Sözleşmeli Pozisyonlarına Yerleştirme",
+      "url": "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-20260508151745467",
+      "source": "OSYM",
+      "document_key": "text:00e2adc2011939a7c245f245751cd37ed5a345f1987f53e52ddc4cac23309840",
+      "assessment": {
+        "status": "excluded",
+        "reasons": [
+          "Belirtilen KPSS puan türü adayın puan türünden farklı"
+        ],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [
+          {
+            "score_type": "P3",
+            "minimum_score": 50.0
+          }
+        ],
+        "score_types": [
+          "P3"
+        ],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20098-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme": {
+      "title": "21 Aralık 2009 KPSS-2009/8: Sağlık Bakanlığı Sözleşmeli Pozisyonlarına Yerleştirme",
+      "url": "https://osym.gov.tr/kpss20098-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+      "source": "OSYM",
+      "document_key": "text:9b3b622b8541d4d6ee9dabdc9bb68ca67b323b715c6ce5c987f26ac9ec783add",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20097-tarim-ve-koyisleri-bakanligi-tarim-reformu-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-9-aralik-2009": {
+      "title": "9 Aralık 2009 KPSS-2009/7: Tarım ve Köyişleri Bakanlığı Tarım Reformu Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Yapmak için Adaylardan Tercih Alınması (9 Aralık 2009)",
+      "url": "https://osym.gov.tr/kpss20097-tarim-ve-koyisleri-bakanligi-tarim-reformu-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-9-aralik-2009",
+      "source": "OSYM",
+      "document_key": "pdf:32379e2349bca9999218f48ae2365fe618e0f628b8b6e9359019f3e397895eed",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20096-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme": {
+      "title": "16 Kasım 2009 KPSS-2009/6: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme",
+      "url": "https://osym.gov.tr/kpss20096-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme",
+      "source": "OSYM",
+      "document_key": "text:195615ba9c386fcd0200f267c9f14f3007b7e24b165feaf5158da0b27c98c1ca",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20095-tarim-ve-koyisleri-bakanligi-ile-cevre-ve-orman-bakanligi-devlet-su-isleri-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi": {
+      "title": "14 Ekim 2009 KPSS-2009/5: Tarım ve Köyişleri Bakanlığı ile Çevre ve Orman Bakanlığı Devlet Su İşleri Genel Müdürlüğünün Sözleşmeli Pozisyonlarına Yerleştirme Tercih Bildirimi",
+      "url": "https://osym.gov.tr/kpss20095-tarim-ve-koyisleri-bakanligi-ile-cevre-ve-orman-bakanligi-devlet-su-isleri-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi",
+      "source": "OSYM",
+      "document_key": "text:a24ab5041091409da4797fd3bb00962d597676916aef9b53c804996f40529c91",
+      "assessment": {
+        "status": "excluded",
+        "reasons": [
+          "Belirtilen KPSS puan türü adayın puan türünden farklı"
+        ],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [
+          {
+            "score_type": "P3",
+            "minimum_score": 50.0
+          }
+        ],
+        "score_types": [
+          "P3"
+        ],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20094-turkiye-is-kurumu-ile-sosyal-guvenlik-kurumunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi": {
+      "title": "16 Temmuz 2009 KPSS-2009/4: Türkiye İş Kurumu ile Sosyal Güvenlik Kurumunun Sözleşmeli Pozisyonlarına Yerleştirme Tercih Bildirimi",
+      "url": "https://osym.gov.tr/kpss20094-turkiye-is-kurumu-ile-sosyal-guvenlik-kurumunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi",
+      "source": "OSYM",
+      "document_key": "text:43976b45940759e5121928008099d9224cd6a9c99da251a1be886ed08077ead4",
+      "assessment": {
+        "status": "excluded",
+        "reasons": [
+          "Belirtilen KPSS puan türü adayın puan türünden farklı"
+        ],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [
+          {
+            "score_type": "P3",
+            "minimum_score": 70.0
+          }
+        ],
+        "score_types": [
+          "P3"
+        ],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirim-suresinin-uzatilmasi": {
+      "title": "14 Temmuz 2009 KPSS-2009/3: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Tercih Bildirim Süresinin Uzatılması",
+      "url": "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirim-suresinin-uzatilmasi",
+      "source": "OSYM",
+      "document_key": "text:3951e897985f4629bd78afa07395456e7de4839364f434e35297decd827a0166",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirimi": {
+      "title": "30 Haziran 2009 KPSS-2009/3: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Tercih Bildirimi",
+      "url": "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirimi",
+      "source": "OSYM",
+      "document_key": "text:6fa31015ecd0accf160238becddbdf2877c1dabacfbb3ea687980f10c0b12887",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/2009kpss-a-grubu-ve-ogretmenlik-basvuru-yapacak-olan-adaylar-icin-meb-duyurusu": {
+      "title": "29 Nisan 2009 2009-KPSS A Grubu ve Öğretmenlik: Başvuru Yapacak Olan Adaylar İçin M.E.B. Duyurusu",
+      "url": "https://osym.gov.tr/2009kpss-a-grubu-ve-ogretmenlik-basvuru-yapacak-olan-adaylar-icin-meb-duyurusu",
+      "source": "OSYM",
+      "document_key": "text:ac3879f1ae75f3ae697e12d6a359f251bf2f0968d5cab8759c3f5835a9184e16",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": true,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20092-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu": {
+      "title": "11 Şubat 2009 KPSS-2009/2: Tarım ve Köyişleri Bakanlığı'nın Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınmasına Dair Basın Duyurusu",
+      "url": "https://osym.gov.tr/kpss20092-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu",
+      "source": "OSYM",
+      "document_key": "text:02fab1fdbbdac0005059a7e2a2d4c2cb945ae8f6268e221f347eed6e627d75f6",
+      "assessment": {
+        "status": "excluded",
+        "reasons": [
+          "Belirtilen KPSS puan türü adayın puan türünden farklı"
+        ],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [
+          {
+            "score_type": "P3",
+            "minimum_score": 50.0
+          }
+        ],
+        "score_types": [
+          "P3"
+        ],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20091-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu": {
+      "title": "2 Şubat 2009 KPSS-2009/1: Sağlık Bakanlığı Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınmasına Dair Basın Duyurusu",
+      "url": "https://osym.gov.tr/kpss20091-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu",
+      "source": "OSYM",
+      "document_key": "text:5dfb77bd56b941a0a0e9a9b8f6f493a963f38bb1b8fa86b7d3c94c15a99c01dd",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20084-tercih-islemleri-ile-ilgili-duyuru": {
+      "title": "5 Ocak 2009 KPSS-2008/4: Tercih İşlemleri ile İlgili Duyuru",
+      "url": "https://osym.gov.tr/kpss20084-tercih-islemleri-ile-ilgili-duyuru",
+      "source": "OSYM",
+      "document_key": "text:ccdc4e103c68c1edef6dd2d4563cf8936dc88872c640a88ccf4dac10b1e2c65b",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylarin-dikkatine": {
+      "title": "24 Aralık 2008 KPSS-2008/4: Tercih Yapacak Adayların Dikkatine",
+      "url": "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylarin-dikkatine",
+      "source": "OSYM",
+      "document_key": "text:bef8bdd8930636a03a42f7a4cebc30942921cb54bdfac5cbeee22a435e44f8d8",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylar-icin-duyuru": {
+      "title": "16 Aralık 2008 KPSS-2008/4: Tercih Yapacak Adaylar İçin Duyuru",
+      "url": "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylar-icin-duyuru",
+      "source": "OSYM",
+      "document_key": "text:fa0f05c44028f89e9c76563fe0a41d32df00b51fe307591c3eedae22e717e69b",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "Birden fazla kadro/puan koşulu var; satır bazında inceleme gerekli",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "İlanda farklı KPSS yılı var; yıl şartını kontrol et",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "score_ambiguous": true,
+        "kpss_exempt": false,
+        "education_levels": [
+          "Ortaöğretim / lise",
+          "Ön lisans",
+          "Lisans"
+        ],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": true,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
+    },
+    "https://osym.gov.tr/kpss-20083-tercih-yapacak-adaylar-icin-duyuru": {
+      "title": "3 Haziran 2008 KPSS 2008/3 Tercih Yapacak Adaylar İçin Duyuru",
+      "url": "https://osym.gov.tr/kpss-20083-tercih-yapacak-adaylar-icin-duyuru",
+      "source": "OSYM",
+      "document_key": "text:b2ce55592093238a30c42c73dd531575f3b6662da7d9731a206245181cb209a8",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": true,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": []
+      },
+      "checked_on": "2026-12-20",
+      "policy": "12155a82c1208a04"
     }
   },
   "documents": {
@@ -21787,7 +22829,31 @@
     "text:6a007e7ff54e0732f916fdce73b66a551315eae98315c3d9d8ce526618855b90": "https://osym.gov.tr/kpss20115-cevre-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-yapmak-isteyen-adaylarin-dikkatine",
     "text:533368fbd05e772483ea8135fd2e93ca0bef610513bcef634e3677fc1effb067": "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlari-icin-tercih-yapmak-isteyen-adaylarin-dikkatine-22022011-guncellendi",
     "text:62507f2150040233e1116bd0c81e8a3ce9cf89fd95102bd20b71107215de5cb6": "https://osym.gov.tr/kpss20115-cevre-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-    "text:a27dd2fc5ae612a8bba95ce39b2f5f84f2573bcd69c0ca2e401ad43b0ad69c83": "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
+    "text:a27dd2fc5ae612a8bba95ce39b2f5f84f2573bcd69c0ca2e401ad43b0ad69c83": "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+    "text:b0c8c9f85d8048fb8e83109be1afe26153a2051c38554fa852472e2693e6eea7": "https://osym.gov.tr/kpss20102-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+    "text:e22d2368c257231e083e5295a1597e7f79ee102694b3af25ebf7f94bddbcf00c": "https://osym.gov.tr/kpss20113-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+    "text:b767baa09a42f7437af7ac1d261a529ce29c70e138cf07e92229395bc0ef8da5": "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvuru-sureleri",
+    "text:204a79c9831cbead36a6c29cfbd575154fcb9eaf4ba74e82039960a1decfc24f": "https://osym.gov.tr/kpss20105-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+    "text:5b86f15196d67a670a6e08b615ec95a2377b4b89d750bfb646eca2b1d16255e4": "https://osym.gov.tr/kpss20104-cevre-ve-orman-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+    "text:95076c2110aed1d556b2e4407753807c57a49d7da231ecd12c1acdb74f20792d": "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvurular",
+    "text:8ee08754c6815fcad011734658939bce8e8689a7f1e100dd865df760bb3d2f44": "https://osym.gov.tr/kpss20101-tercihler",
+    "text:b4ab7b0dfb4400116c6c9d02488eb5835b507bebb10352f854e8757a2e5a42a6": "https://osym.gov.tr/2010kpss-lisans-basvurular",
+    "text:f1cdea635af3f3deb6c442d24c309c2218d22688394700912c4163a9bee2e900": "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+    "text:00e2adc2011939a7c245f245751cd37ed5a345f1987f53e52ddc4cac23309840": "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-20260508151745467",
+    "text:9b3b622b8541d4d6ee9dabdc9bb68ca67b323b715c6ce5c987f26ac9ec783add": "https://osym.gov.tr/kpss20098-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+    "pdf:32379e2349bca9999218f48ae2365fe618e0f628b8b6e9359019f3e397895eed": "https://osym.gov.tr/kpss20097-tarim-ve-koyisleri-bakanligi-tarim-reformu-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-9-aralik-2009",
+    "text:195615ba9c386fcd0200f267c9f14f3007b7e24b165feaf5158da0b27c98c1ca": "https://osym.gov.tr/kpss20096-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme",
+    "text:a24ab5041091409da4797fd3bb00962d597676916aef9b53c804996f40529c91": "https://osym.gov.tr/kpss20095-tarim-ve-koyisleri-bakanligi-ile-cevre-ve-orman-bakanligi-devlet-su-isleri-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi",
+    "text:43976b45940759e5121928008099d9224cd6a9c99da251a1be886ed08077ead4": "https://osym.gov.tr/kpss20094-turkiye-is-kurumu-ile-sosyal-guvenlik-kurumunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi",
+    "text:3951e897985f4629bd78afa07395456e7de4839364f434e35297decd827a0166": "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirim-suresinin-uzatilmasi",
+    "text:6fa31015ecd0accf160238becddbdf2877c1dabacfbb3ea687980f10c0b12887": "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirimi",
+    "text:ac3879f1ae75f3ae697e12d6a359f251bf2f0968d5cab8759c3f5835a9184e16": "https://osym.gov.tr/2009kpss-a-grubu-ve-ogretmenlik-basvuru-yapacak-olan-adaylar-icin-meb-duyurusu",
+    "text:02fab1fdbbdac0005059a7e2a2d4c2cb945ae8f6268e221f347eed6e627d75f6": "https://osym.gov.tr/kpss20092-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu",
+    "text:5dfb77bd56b941a0a0e9a9b8f6f493a963f38bb1b8fa86b7d3c94c15a99c01dd": "https://osym.gov.tr/kpss20091-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu",
+    "text:ccdc4e103c68c1edef6dd2d4563cf8936dc88872c640a88ccf4dac10b1e2c65b": "https://osym.gov.tr/kpss20084-tercih-islemleri-ile-ilgili-duyuru",
+    "text:bef8bdd8930636a03a42f7a4cebc30942921cb54bdfac5cbeee22a435e44f8d8": "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylarin-dikkatine",
+    "text:fa0f05c44028f89e9c76563fe0a41d32df00b51fe307591c3eedae22e717e69b": "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylar-icin-duyuru",
+    "text:b2ce55592093238a30c42c73dd531575f3b6662da7d9731a206245181cb209a8": "https://osym.gov.tr/kpss-20083-tercih-yapacak-adaylar-icin-duyuru"
   },
   "aliases": {
     "https://www.konya.bel.tr/haber/konya-buyuksehirde-zabita-memuru-alimi-icin-basvurular-devam-ediyor": "https://www.konya.bel.tr/haber/konya-buyuksehirde-zabita-memuru-alimi-icin-basvurular-devam-ediyor",
@@ -22181,18 +23247,42 @@
     "https://osym.gov.tr/kpss20115-cevre-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-yapmak-isteyen-adaylarin-dikkatine": "https://osym.gov.tr/kpss20115-cevre-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-icin-tercih-yapmak-isteyen-adaylarin-dikkatine",
     "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlari-icin-tercih-yapmak-isteyen-adaylarin-dikkatine-22022011-guncellendi": "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlari-icin-tercih-yapmak-isteyen-adaylarin-dikkatine-22022011-guncellendi",
     "https://osym.gov.tr/kpss20115-cevre-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": "https://osym.gov.tr/kpss20115-cevre-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
-    "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi"
+    "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": "https://osym.gov.tr/kpss20114-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+    "https://osym.gov.tr/kpss20102-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": "https://osym.gov.tr/kpss20102-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+    "https://osym.gov.tr/kpss20113-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": "https://osym.gov.tr/kpss20113-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+    "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvuru-sureleri": "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvuru-sureleri",
+    "https://osym.gov.tr/kpss20105-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme": "https://osym.gov.tr/kpss20105-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+    "https://osym.gov.tr/kpss20104-cevre-ve-orman-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme": "https://osym.gov.tr/kpss20104-cevre-ve-orman-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+    "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvurular": "https://osym.gov.tr/2010kpss-ortaogretim-onlisans-basvurular",
+    "https://osym.gov.tr/kpss20101-tercihler": "https://osym.gov.tr/kpss20101-tercihler",
+    "https://osym.gov.tr/2010kpss-lisans-basvurular": "https://osym.gov.tr/2010kpss-lisans-basvurular",
+    "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme": "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+    "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-20260508151745467": "https://osym.gov.tr/kpss20103-tarim-ve-koyisleri-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-20260508151745467",
+    "https://osym.gov.tr/kpss20098-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme": "https://osym.gov.tr/kpss20098-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme",
+    "https://osym.gov.tr/kpss20097-tarim-ve-koyisleri-bakanligi-tarim-reformu-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-9-aralik-2009": "https://osym.gov.tr/kpss20097-tarim-ve-koyisleri-bakanligi-tarim-reformu-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-9-aralik-2009",
+    "https://osym.gov.tr/kpss20096-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme": "https://osym.gov.tr/kpss20096-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme",
+    "https://osym.gov.tr/kpss20095-tarim-ve-koyisleri-bakanligi-ile-cevre-ve-orman-bakanligi-devlet-su-isleri-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi": "https://osym.gov.tr/kpss20095-tarim-ve-koyisleri-bakanligi-ile-cevre-ve-orman-bakanligi-devlet-su-isleri-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi",
+    "https://osym.gov.tr/kpss20094-turkiye-is-kurumu-ile-sosyal-guvenlik-kurumunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi": "https://osym.gov.tr/kpss20094-turkiye-is-kurumu-ile-sosyal-guvenlik-kurumunun-sozlesmeli-pozisyonlarina-yerlestirme-tercih-bildirimi",
+    "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirim-suresinin-uzatilmasi": "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirim-suresinin-uzatilmasi",
+    "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirimi": "https://osym.gov.tr/kpss20093-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-tercih-bildirimi",
+    "https://osym.gov.tr/2009kpss-a-grubu-ve-ogretmenlik-basvuru-yapacak-olan-adaylar-icin-meb-duyurusu": "https://osym.gov.tr/2009kpss-a-grubu-ve-ogretmenlik-basvuru-yapacak-olan-adaylar-icin-meb-duyurusu",
+    "https://osym.gov.tr/kpss20092-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu": "https://osym.gov.tr/kpss20092-tarim-ve-koyisleri-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu",
+    "https://osym.gov.tr/kpss20091-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu": "https://osym.gov.tr/kpss20091-saglik-bakanligi-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasina-dair-basin-duyurusu",
+    "https://osym.gov.tr/kpss20084-tercih-islemleri-ile-ilgili-duyuru": "https://osym.gov.tr/kpss20084-tercih-islemleri-ile-ilgili-duyuru",
+    "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylarin-dikkatine": "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylarin-dikkatine",
+    "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylar-icin-duyuru": "https://osym.gov.tr/kpss20084-tercih-yapacak-adaylar-icin-duyuru",
+    "https://osym.gov.tr/kpss-20083-tercih-yapacak-adaylar-icin-duyuru": "https://osym.gov.tr/kpss-20083-tercih-yapacak-adaylar-icin-duyuru"
   },
   "delivery_cursor": 1,
   "last_run": {
-    "at": "2026-12-20T02:35:37.884798+03:00",
+    "at": "2026-12-20T15:27:34.897291+03:00",
     "status": "partial_source_error",
     "messages_sent": 0,
-    "delivery_deferred": true,
+    "delivery_deferred": false,
     "sources_ok": 11,
     "sources_total": 14,
-    "details_failed": 3,
+    "details_failed": 0,
     "pending_messages": 0,
-    "pending_details": 402
+    "pending_details": 378
   }
 }
