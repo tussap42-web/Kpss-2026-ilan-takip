@@ -1439,7 +1439,7 @@
         "positions": [],
         "unverified_deadline": "2026-11-08"
       },
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://www.iskur.gov.tr/ozel-istihdam-burolari/basvuru-bilgileri": {
@@ -1481,7 +1481,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://www.saglik.gov.tr/TR-103626/4924-sozlesmeli-personel-hakkinda-genelge-20231.html": {
@@ -20133,7 +20133,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-24",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-2011kpss2-icin-tercih-yapmak-isteyen-adaylarin-dikkatine": {
@@ -20171,7 +20171,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-24",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme2011kpss2-icin-tercih-yapmak-isteyen-adaylarin-dikkatine": {
@@ -21795,7 +21795,7 @@
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilankategori/daimi-isci-ilanlari": {
-      "title": "Daimi İşçi İlanları",
+      "title": "Daimi İşçi Alım İlanları",
       "url": "https://ilan.memurlar.net/ilankategori/daimi-isci-ilanlari",
       "source": "Memurlar.net",
       "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
@@ -21830,7 +21830,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilankategori/gecici-isci-ilanlari": {
@@ -21869,7 +21869,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87299/tunceli-gemisgezek-belediyesi-2-isci-alacak.html": {
@@ -21947,7 +21947,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87297/adana-yuregir-sydv-gecici-2-isci-alacak.html": {
@@ -22025,7 +22025,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87295/hatay-payas-sydv-gecici-3-isci-alacak.html": {
@@ -22142,7 +22142,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87292/izmir-karaburun-belediyesi-1-isci-alacak.html": {
@@ -22220,7 +22220,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-30",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87290/antalya-demre-hizmet-gecici-1-isci-alacak.html": {
@@ -24732,6 +24732,552 @@
       },
       "checked_on": "2026-12-29",
       "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87316/saglik-bakanligi-8-939-i-sci-alacak.html": {
+      "title": "Sağlık Bakanlığı 8.939 İşçi Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87316/saglik-bakanligi-8-939-i-sci-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87307/vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alacak.html": {
+      "title": "Vakıflar Genel Müdürlüğü 8 müfettiş yardımcısı alacak",
+      "url": "https://ilan.memurlar.net/ilan/87307/vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87306/kapadokya-alan-baskanligi-15-surekli-isci-alacak.html": {
+      "title": "Kapadokya Alan Başkanlığı 15 sürekli işçi alacak",
+      "url": "https://ilan.memurlar.net/ilan/87306/kapadokya-alan-baskanligi-15-surekli-isci-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87304/kiyi-emniyeti-12-daimi-isci-alacak-8-i-tahlisiyeci.html": {
+      "title": "Kıyı Emniyeti 12 daimi işçi alacak: 8'i tahlisiyeci",
+      "url": "https://ilan.memurlar.net/ilan/87304/kiyi-emniyeti-12-daimi-isci-alacak-8-i-tahlisiyeci.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87415/kayseri-bunyan-belediyesi-2-memur-alacak.html": {
+      "title": "Kayseri Bünyan Belediyesi 2 memur alacak",
+      "url": "https://ilan.memurlar.net/ilan/87415/kayseri-bunyan-belediyesi-2-memur-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87346/sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak.html": {
+      "title": "Sivas Buruciye A.Ş. 2 Daimi İş Güvenliği Uzmanı Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87346/sivas-buruciye-a-s-2-daimi-i-s-guvenligi-uzmani-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87338/bitlis-mutki-belediyesi-personel-ltd-sti-1-daimi-i-sci-alacak.html": {
+      "title": "Bitlis Mutki Belediyesi Personel Ltd. Şti. 1 Daimi İşçi Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87338/bitlis-mutki-belediyesi-personel-ltd-sti-1-daimi-i-sci-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87404/recep-tayyip-erdogan-universitesi-1-sozlesmeli-personel-alacak.html": {
+      "title": "Recep Tayyip Erdoğan Üniversitesi 1 Sözleşmeli Personel Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87404/recep-tayyip-erdogan-universitesi-1-sozlesmeli-personel-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87396/gebze-teknik-universitesi-6-sozlesmeli-personel-alacak.html": {
+      "title": "Gebze Teknik Üniversitesi 6 sözleşmeli personel alacak",
+      "url": "https://ilan.memurlar.net/ilan/87396/gebze-teknik-universitesi-6-sozlesmeli-personel-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87391/usak-universitesi-15-sozlesmeli-personel-alacak.html": {
+      "title": "Uşak Üniversitesi 15 Sözleşmeli Personel Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87391/usak-universitesi-15-sozlesmeli-personel-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87387/hakkari-universitesi-1-sozlesmeli-canli-model-alacak.html": {
+      "title": "Hakkari Üniversitesi 1 Sözleşmeli Canlı Model Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87387/hakkari-universitesi-1-sozlesmeli-canli-model-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87386/candir-belediyesi-1-sozlesmeli-personel-alacak.html": {
+      "title": "Çandır Belediyesi 1 Sözleşmeli Personel Alacak",
+      "url": "https://ilan.memurlar.net/ilan/87386/candir-belediyesi-1-sozlesmeli-personel-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87354/erzurum-pazaryolu-belediyesi-1-sehir-plancisi-alacak.html": {
+      "title": "Erzurum Pazaryolu Belediyesi 1 şehir plancısı alacak",
+      "url": "https://ilan.memurlar.net/ilan/87354/erzurum-pazaryolu-belediyesi-1-sehir-plancisi-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
+    },
+    "https://ilan.memurlar.net/ilan/87353/yozgat-saraykent-belediyesi-5-itfaiye-eri-alacak.html": {
+      "title": "Yozgat Saraykent Belediyesi 5 itfaiye eri alacak",
+      "url": "https://ilan.memurlar.net/ilan/87353/yozgat-saraykent-belediyesi-5-itfaiye-eri-alacak.html",
+      "source": "Memurlar.net",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
+      "assessment": {
+        "status": "review",
+        "reasons": [],
+        "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
+          "KPSS taban puanı açık biçimde okunamadı",
+          "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
+          "Mezuniyet/bölüm uygunluğu doğrulanamadı",
+          "Yaş, belge, deneyim ve diğer özel şartlar ayrıca kontrol edilmeli",
+          "Belge/kadro kapsamı belirsiz; kesin eleme yapılmadı"
+        ],
+        "deadline": null,
+        "minimum_score": null,
+        "application_start": null,
+        "application_start_ambiguous": false,
+        "score_conditions": [],
+        "score_types": [],
+        "score_ambiguous": false,
+        "kpss_exempt": false,
+        "education_levels": [],
+        "evidence_complete": false,
+        "general_associate_code": false,
+        "department_mentioned": false,
+        "general_associate_requirement": false,
+        "minimum_high_school_open": false,
+        "exam_year_conflict": false,
+        "driver_license_b": false,
+        "special_conditions_detected": false,
+        "positions": [],
+        "unverified_deadline": null
+      },
+      "checked_on": "2026-12-30",
+      "policy": "12155a82c1208a04"
     }
   },
   "documents": {
@@ -26270,14 +26816,14 @@
   },
   "delivery_cursor": 1,
   "last_run": {
-    "at": "2026-12-29T18:07:10.371066+03:00",
+    "at": "2026-12-30T00:51:26.834460+03:00",
     "status": "partial_source_error",
     "messages_sent": 0,
-    "delivery_deferred": false,
-    "sources_ok": 11,
+    "delivery_deferred": true,
+    "sources_ok": 10,
     "sources_total": 14,
-    "details_failed": 19,
+    "details_failed": 22,
     "pending_messages": 0,
-    "pending_details": 433
+    "pending_details": 450
   }
 }
