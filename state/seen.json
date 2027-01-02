@@ -6098,7 +6098,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://yhgm.saglik.gov.tr/TR-127037/2027-yili-yurt-disi-saglik-tesisleri-personel-gorevlendirme-basvurusu.html": {
@@ -12624,7 +12624,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html": {
@@ -12660,7 +12660,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf": {
@@ -12909,11 +12909,12 @@
       "title": "Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alacak",
       "url": "https://ilan.memurlar.net/ilan/87272/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alacak.html",
       "source": "Memurlar.net",
-      "document_key": "text:ae6e02cdf23d6dbf177e04c002b787c76d7eb704436f213779c3576be78ca45d",
+      "detail_warning": "İlan ayrıntıları okunamadı (HTTPError)",
       "assessment": {
         "status": "review",
         "reasons": [],
         "warnings": [
+          "Son başvuru tarihi belirlenemedi veya birden fazla tarih var",
           "KPSS taban puanı açık biçimde okunamadı",
           "Aday puanı yaklaşık; başvuruda kesin puan kullanılmalı",
           "Mezuniyet/bölüm uygunluğu doğrulanamadı",
@@ -12925,26 +12926,22 @@
         "application_start": null,
         "application_start_ambiguous": false,
         "score_conditions": [],
-        "score_types": [
-          "P3"
-        ],
-        "score_ambiguous": true,
+        "score_types": [],
+        "score_ambiguous": false,
         "kpss_exempt": false,
-        "education_levels": [
-          "Lisans"
-        ],
-        "evidence_complete": true,
+        "education_levels": [],
+        "evidence_complete": false,
         "general_associate_code": false,
         "department_mentioned": false,
         "general_associate_requirement": false,
         "minimum_high_school_open": false,
         "exam_year_conflict": false,
         "driver_license_b": false,
-        "special_conditions_detected": true,
+        "special_conditions_detected": false,
         "positions": [],
-        "unverified_deadline": "2027-01-04"
+        "unverified_deadline": null
       },
-      "checked_on": "2026-12-17",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://ilan.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html": {
@@ -15900,7 +15897,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/2020kpss-din-hizmetleri-alan-bilgisi-dhbt-basvurularinin-alinmasi": {
@@ -15976,7 +15973,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss202012-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16013,7 +16010,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/2020-kamu-personel-secme-sinavi-kpss-ortaogretim-basvurularinin-alinmasi": {
@@ -16091,7 +16088,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss202010-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16128,7 +16125,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/2020-kamu-personel-secme-sinavi-kpss-on-lisans-basvurularinin-alinmasi": {
@@ -16170,7 +16167,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20201-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16207,7 +16204,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20209-tarim-ve-orman-bakanligi-meteoroloji-genel-mudurlugunun-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16244,7 +16241,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/2020-kamu-personel-secme-sinavi-kpss-lisans-basvurularinin-alinmasi": {
@@ -16286,7 +16283,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20208-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16323,7 +16320,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20207-tarim-ve-orman-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16360,7 +16357,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20206-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16397,7 +16394,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20205-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16434,7 +16431,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20204-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16471,7 +16468,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20203-cevre-ve-sehircilik-bakanligi-tapu-ve-kadastro-genel-mudurlugu-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16508,7 +16505,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20198-cevre-ve-sehircilik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16545,7 +16542,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20197-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16582,7 +16579,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss-20192-tercih-islemlerinde-tercih-yapan-veya-tercih-yapacak-olan-adaylarin-dikkatine": {
@@ -16624,7 +16621,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20192-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -16661,7 +16658,7 @@
         "special_conditions_detected": false,
         "positions": []
       },
-      "checked_on": "2026-12-27",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://osym.gov.tr/kpss20196-aile-calisma-ve-sosyal-hizmetler-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi": {
@@ -23778,7 +23775,7 @@
         "positions": [],
         "unverified_deadline": null
       },
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "policy": "12155a82c1208a04"
     },
     "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar": {
@@ -27767,14 +27764,14 @@
   },
   "delivery_cursor": 1,
   "last_run": {
-    "at": "2027-01-02T00:43:38.167058+03:00",
+    "at": "2027-01-02T16:50:31.283177+03:00",
     "status": "partial_source_error",
     "messages_sent": 0,
-    "delivery_deferred": true,
-    "sources_ok": 11,
+    "delivery_deferred": false,
+    "sources_ok": 9,
     "sources_total": 14,
-    "details_failed": 0,
+    "details_failed": 6,
     "pending_messages": 0,
-    "pending_details": 430
+    "pending_details": 401
   }
 }
